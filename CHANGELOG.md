@@ -3,6 +3,7 @@
 ## Unreleased
 
 ### Mudanças técnicas
+- Configuração do Cursor e do Codex removida; o repositório atende só o Claude Code e o Pi.
 - O fluxo do GitHub Actions foi reduzido a verificações curtas.
 - Merges com texto livre e reversões não travam mais o versionamento automático.
 - A automação do GitHub ficou só com a abertura de pedidos de integração e o versionamento; segredos continuam verificados no Actions, por o repositório ser público.
