@@ -1,6 +1,6 @@
 // Gerado por scripts/generate-pi-theme.mjs a partir dos tokens. Não edite.
 // Instalado pelas extensões com registerInteiroPiThemes (pi-theme-install.ts).
-export const PI_THEMES_VERSION = "2.0.1";
+export const PI_THEMES_VERSION = "3.1.0";
 export interface PiThemeFile {
   $schema: string;
   name: string;
